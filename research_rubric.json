@@ -1,0 +1,276 @@
+{
+  "version": "1.0",
+  "created_at": "2026-02-07T12:00:00Z",
+  "updated_at": "2026-02-07T18:41:25.758962+00:00",
+  "current_agent": "orchestrator",
+  "agent_status": {
+    "orchestrator": {
+      "status": "completed",
+      "started_at": "2026-02-07T12:00:00Z",
+      "completed_at": "2026-02-07T18:41:25.758934+00:00",
+      "error": null
+    },
+    "researcher": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "error": null
+    },
+    "writer": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "error": null
+    },
+    "reviewer": {
+      "status": "pending",
+      "started_at": null,
+      "completed_at": null,
+      "error": null
+    }
+  },
+  "phases": [
+    {
+      "id": "phase_1",
+      "name": "Problem Analysis & Literature Review",
+      "order": 1,
+      "items": [
+        {
+          "id": "item_001",
+          "description": "Analyze repository structure and define project architecture",
+          "acceptance_criteria": "Written document (architecture.md) listing all planned modules (convex inversion engine, genetic/evolutionary solver, sparse data handler, data ingestion layer, validation pipeline, mesh comparison toolkit, target selector) with dependency graph and data-flow diagram. Must specify Python package layout with at least 6 top-level subpackages.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_002",
+          "description": "Conduct literature review on lightcurve inversion methods via web search",
+          "acceptance_criteria": "Web searches performed for: (1) convex lightcurve inversion Kaasalainen method, (2) non-convex asteroid shape genetic algorithms SAGE, (3) sparse photometry asteroid inversion Gaia ZTF, (4) ADAM multi-data asteroid modeling, (5) KOALA asteroid inversion. At least 15 relevant papers identified and summarized in a literature_review.md file covering convex inversion, non-convex/genetic approaches, sparse-data techniques, and multi-modal fusion. Each summary must include authors, year, key contribution, and limitations.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_003",
+          "description": "Create and populate sources.bib with BibTeX entries for all consulted references",
+          "acceptance_criteria": "sources.bib exists in repo root with valid BibTeX entries for at least 15 papers including mandatory entries for: Kaasalainen et al. (2001), Kaasalainen & Torppa (2001), Bartczak & Dudzinski (2018), Durech et al. (2010), Viikinkoski et al. (2015), Cellino et al. (2009) on sparse Gaia data, Hanus et al. (2011/2013) on combined sparse+dense inversion, Carry (2012) on asteroid density/shape survey, and Torppa et al. (2003) on convex shape optimization. Each entry must have author, title, journal, year, and doi/url fields.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_004",
+          "description": "Survey existing open-source LCI codebases and tool capabilities",
+          "acceptance_criteria": "Web search conducted for open-source implementations of asteroid lightcurve inversion (e.g., DAMIT convexinv source, SAGE code, KOALA, MPO LCInvert documentation, Asteroid@home BOINC client, OpenDR rendering). Comparison table created in literature_review.md documenting at least 5 tools/codebases with columns: name, language, inversion type (convex/non-convex), sparse-data support (yes/no), public availability, key algorithmic limitations. Findings cited in sources.bib.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_005",
+          "description": "Formalize the mathematical framework for the hybrid inversion engine",
+          "acceptance_criteria": "Document (math_framework.md) specifying: (1) the forward scattering model (Lommel-Seeliger + Lambert or Hapke BRDF) with explicit equations, (2) convex shape parameterization via spherical harmonics or vertex facet representation, (3) the chi-squared + regularization loss function with at least 3 regularization terms (smoothness, convexity penalty, area weighting), (4) gradient derivations for Levenberg-Marquardt or conjugate-gradient minimizer, (5) genetic algorithm chromosome encoding for non-convex shapes. All equations must reference the specific papers from sources.bib they derive from.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "phase_2",
+      "name": "Baseline Implementation & Metrics",
+      "order": 2,
+      "items": [
+        {
+          "id": "item_006",
+          "description": "Implement data ingestion layer for ALCDEF dense lightcurves",
+          "acceptance_criteria": "Python module (data/alcdef_parser.py) that downloads and parses ALCDEF .txt format files. Must handle: (1) multi-session files, (2) extraction of JD, magnitude, magnitude error, filter band, (3) metadata extraction (asteroid designation, observer code, reference). Unit tests pass on at least 3 real ALCDEF lightcurve files for asteroids 433 Eros, 25143 Itokawa, and 1580 Betulia. Parser output validated against manually inspected values for >= 10 data points per asteroid.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_007",
+          "description": "Implement data ingestion for sparse photometry sources (Gaia DR3, ZTF, Pan-STARRS)",
+          "acceptance_criteria": "Python module (data/sparse_ingest.py) with functions to query and parse: (1) Gaia DR3 SSO photometry (via TAP or bulk download), (2) ZTF lightcurve service API or bulk catalog, (3) Pan-STARRS DR2 forced photometry. Each source returns standardized output: JD, calibrated magnitude, error, filter, heliocentric/geocentric distances, phase angle. Demonstrated on at least 2 asteroids per source with >= 50 sparse points each. MPC orbital elements fetched for geometry computation.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_008",
+          "description": "Implement ground-truth shape model ingestion from DAMIT and JPL radar",
+          "acceptance_criteria": "Python module (data/ground_truth.py) that: (1) downloads .obj or vertex-facet format shape models from DAMIT for at least 5 asteroids including 433 Eros, 25143 Itokawa, 216 Kleopatra, (2) parses JPL radar shape models (Ostro/Hudson format or .obj), (3) normalizes all meshes to unit volume for comparison. Loaded meshes validated by computing surface area and volume and cross-checking against published values (within 5% tolerance).",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_009",
+          "description": "Implement mesh comparison metrics: Hausdorff distance and Volumetric IoU",
+          "acceptance_criteria": "Python module (metrics/mesh_compare.py) implementing: (1) symmetric Hausdorff distance between two triangle meshes (after optimal alignment via ICP or PCA), (2) Volumetric Intersection over Union computed via voxelization at configurable resolution (default 128^3). Unit tests pass on synthetic test cases: (a) identical meshes yield Hausdorff=0 and IoU=1.0, (b) sphere vs. slightly deformed sphere yields Hausdorff < 0.05 and IoU > 0.95, (c) sphere vs. cube yields IoU < 0.85. Performance: runs in < 30 seconds for meshes with up to 10,000 vertices.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_010",
+          "description": "Implement forward scattering model and synthetic lightcurve generator",
+          "acceptance_criteria": "Python module (engine/scattering.py) implementing Lommel-Seeliger + Lambert scattering law with configurable weight parameter c_L. Given a triangulated shape model, spin axis (lambda, beta), rotation period P, and epoch, computes predicted brightness at arbitrary observer/sun geometry. Synthetic lightcurves generated for 433 Eros using the DAMIT shape model must match published dense lightcurves from ALCDEF with residual RMS < 0.05 mag after phase-curve correction. Test compares at least 2 apparitions.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_011",
+          "description": "Implement period search module using Lomb-Scargle and phase dispersion minimization",
+          "acceptance_criteria": "Python module (engine/period_search.py) implementing: (1) Lomb-Scargle periodogram, (2) Phase Dispersion Minimization (PDM) as cross-validation. Applied to real ALCDEF data for at least 5 asteroids with LCDB quality U >= 3. Recovered periods must match LCDB catalog values within 0.1% for at least 4 of 5 test targets. Module outputs period, uncertainty estimate, and periodogram plot saved to figures/.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "phase_3",
+      "name": "Core Research & Novel Approaches",
+      "order": 3,
+      "items": [
+        {
+          "id": "item_012",
+          "description": "Implement convex inversion engine (Kaasalainen-Torppa method)",
+          "acceptance_criteria": "Python module (engine/convex_inversion.py) implementing: (1) shape parameterization via spherical harmonics (up to degree/order 8) or Gaussian surface densities, (2) Levenberg-Marquardt minimizer with analytic Jacobian, (3) convexity regularization to enforce positive curvature, (4) simultaneous optimization over spin axis (lambda, beta), period P, and shape coefficients. No dependency on external inversion libraries for core logic (numpy/scipy for linear algebra permitted). Applied to synthetic lightcurves from item_010, recovered shape must achieve Hausdorff distance < 0.03 (normalized) and IoU > 0.90 against input convex hull of known shape.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_013",
+          "description": "Implement genetic/evolutionary non-convex shape solver (SAGE-inspired)",
+          "acceptance_criteria": "Python module (engine/genetic_inversion.py) implementing: (1) chromosome encoding of vertex displacements on a subdivision mesh, (2) fitness function = lightcurve chi-squared + mesh-quality penalty (self-intersection, triangle aspect ratio), (3) crossover and mutation operators preserving mesh topology, (4) population size >= 100, running for >= 500 generations. Optional C++ acceleration for fitness evaluation. Applied to synthetic lightcurves of 216 Kleopatra (bifurcated shape), must recover concavity: IoU > 0.75 against ground-truth non-convex shape, demonstrably better than convex-only solution (IoU improvement >= 0.10). References Bartczak & Dudzinski (2018) in code docstrings.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_014",
+          "description": "Implement sparse-data inversion module for survey-quality photometry",
+          "acceptance_criteria": "Python module (engine/sparse_inversion.py) implementing the methodology of Durech et al. (2010): (1) handles non-uniform, low-cadence observations with individual calibration offsets per apparition, (2) robust outlier rejection (sigma-clipping or iterative reweighting), (3) pole-scanning grid search over (lambda, beta) with convex inversion at each grid point, (4) handles mixed dense+sparse datasets with proper weighting. Tested on real Gaia DR3 sparse data combined with ALCDEF dense data for at least 3 asteroids with DAMIT models. Pole solutions must fall within 10 degrees of DAMIT published poles for at least 2 of 3 targets.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_015",
+          "description": "Develop novel hybrid pipeline combining convex seed with genetic refinement",
+          "acceptance_criteria": "Python module (engine/hybrid_pipeline.py) that: (1) runs convex inversion first to establish spin state and convex seed shape, (2) uses convex result to initialize genetic solver with warm-started population, (3) implements adaptive mutation rate that decreases as fitness plateaus, (4) final output is non-convex shape + spin vector + period. Tested on at least 3 ground-truth asteroids (Eros, Itokawa, Kleopatra). The hybrid approach must achieve mean IoU >= 0.80 across all 3 targets, and must outperform standalone convex inversion by >= 0.05 IoU on at least 2 of 3 targets. Comparison table included in results/.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_016",
+          "description": "ALCDEF real-data validation of full pipeline on ground-truth asteroids",
+          "acceptance_criteria": "Blind test: run hybrid pipeline (item_015) on real ALCDEF lightcurves (not synthetic) for 433 Eros, 25143 Itokawa, and 216 Kleopatra without providing the known shape model. Compare output shapes against DAMIT/radar ground truth. Results file (results/alcdef_validation.json) must report per-target: (1) recovered period vs LCDB value (agreement within 0.1%), (2) recovered pole vs DAMIT pole (angular deviation in degrees), (3) Hausdorff distance, (4) volumetric IoU. Mean IoU across 3 targets must be >= 0.75. This item is mandatory per task requirements.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_017",
+          "description": "Implement recursive self-optimization loop for convergence below 5% deviation",
+          "acceptance_criteria": "Python script (engine/auto_optimize.py) that: (1) runs blind test from item_016, (2) if mean Hausdorff deviation > 5% or IoU < 0.95, automatically adjusts hyperparameters (loss function weights, regularization lambda, period search resolution, GA population size/generations) using Bayesian optimization or grid search over at least 8 hyperparameter combinations, (3) re-runs blind test and logs improvement per iteration, (4) terminates when deviation < 5% or after 10 iterations. Optimization log saved to results/optimization_log.json showing monotonic improvement trend. References optimization methodology from literature (sources.bib).",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "phase_4",
+      "name": "Experiments & Evaluation",
+      "order": 4,
+      "items": [
+        {
+          "id": "item_018",
+          "description": "Build target selection query engine with priority boolean logic",
+          "acceptance_criteria": "Python module (targets/selector.py) that queries: (1) MPC for NEO flag and diameter estimates, (2) LCDB for quality code U >= 2, (3) DAMIT for existing models. Implements the 4-priority boolean filter: P1 (NEO OR diameter > 100km), P2 (LCDB U >= 2), P3 (NOT in DAMIT), P4 (> 20 lightcurves in ALCDEF OR > 100 sparse points across > 3 apparitions). Output: ranked CSV (results/target_list.csv) with columns: designation, name, NEO_flag, diameter_km, LCDB_U, LCDB_period, n_dense_lcs, n_sparse_points, n_apparitions, priority_score. Must return >= 50 valid candidates.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_019",
+          "description": "Execute inversion pipeline on top 50 candidate targets",
+          "acceptance_criteria": "Batch execution script (run_targets.py) that processes the top 50 targets from item_018. For each target: (1) ingests all available ALCDEF + sparse data, (2) runs period search, (3) runs hybrid inversion pipeline, (4) saves output .obj shape file to results/shapes/{designation}.obj, (5) saves spin vector and period to results/spin_states.csv. At least 40 of 50 targets must converge (chi-squared reduction > 50% from initial). Total runtime logged. Failed targets logged with error reasons in results/failed_targets.log.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_020",
+          "description": "Compare pipeline accuracy against DAMIT/SAGE/KOALA on overlapping targets",
+          "acceptance_criteria": "Identify at least 10 asteroids that have both (a) models in DAMIT produced by standard convex inversion AND (b) sufficient data to run our pipeline. Run our pipeline on these overlapping targets and compare: (1) pole direction agreement (degrees), (2) period agreement (%), (3) lightcurve fit residual RMS. Results table in results/comparison_vs_sota.csv. Our pipeline must achieve pole accuracy within 5 degrees of DAMIT solutions for >= 7 of 10 targets and period accuracy within 0.01% for >= 9 of 10 targets. Discussion of cases where our method diverges, referencing prior work from sources.bib.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_021",
+          "description": "Evaluate sparse-data performance: minimum data threshold analysis",
+          "acceptance_criteria": "Experiment: for 5 well-characterized asteroids with abundant data, progressively subsample to simulate sparse regimes (200, 100, 50, 25, 10 data points). At each level, run inversion 5 times with different random subsamples. Plot and save (figures/sparse_threshold.png): IoU and pole error vs number of data points with error bars. Determine minimum data threshold for reliable inversion (defined as IoU > 0.70 and pole error < 15 degrees in >= 80% of trials). Compare threshold against values reported in Durech et al. (2010) and Hanus et al. (2011). Results saved to results/sparse_analysis.json.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_022",
+          "description": "Evaluate non-convex shape recovery on known bifurcated/irregular asteroids",
+          "acceptance_criteria": "Run genetic inversion (item_013) and hybrid pipeline (item_015) on at least 3 known non-convex asteroids with radar shapes (e.g., 216 Kleopatra, 4769 Castalia, 4179 Toutatis). Compare convex-only vs hybrid results. Generate figures (figures/nonconvex_comparison_{name}.png) showing side-by-side renderings: ground truth, convex result, hybrid result. Hybrid must achieve IoU improvement >= 0.08 over convex-only for at least 2 of 3 targets. Quantitative results in results/nonconvex_evaluation.json.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "phase_5",
+      "name": "Analysis & Documentation",
+      "order": 5,
+      "items": [
+        {
+          "id": "item_023",
+          "description": "Generate comprehensive validation report with convergence metrics",
+          "acceptance_criteria": "Report file (results/validation_report.md) containing: (1) summary table of all ground-truth blind tests (item_016) with Hausdorff distance and IoU per target, (2) optimization convergence plots from item_017 (embedded or referenced in figures/), (3) comparison table vs DAMIT/prior methods (item_020), (4) sparse-data threshold analysis summary (item_021), (5) non-convex evaluation summary (item_022). Report must cite at least 10 papers from sources.bib when discussing methodology and comparing results. All numerical claims must have corresponding data files in results/.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_024",
+          "description": "Produce final prioritized candidate list with shape models and spin vectors",
+          "acceptance_criteria": "Final deliverable file (results/final_candidates.csv) listing top 50 NEA/MBA candidates with columns: rank, designation, name, NEO_flag, diameter_km, period_hours, period_uncertainty, pole_lambda, pole_beta, pole_uncertainty_deg, shape_file_path, chi_squared, data_sources_used, confidence_grade (A/B/C based on IoU-proxy from lightcurve fit). All 50 entries must have corresponding .obj files in results/shapes/. At least 10 candidates must be NEAs. Accompanying summary (results/candidate_summary.md) describing scientific significance and recommended follow-up observations.",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        },
+        {
+          "id": "item_025",
+          "description": "Write complete software documentation and reproducibility guide",
+          "acceptance_criteria": "Updated README.md with: (1) project overview and scientific motivation, (2) installation instructions with requirements.txt or pyproject.toml, (3) usage examples for each pipeline stage (data ingestion, period search, convex inversion, genetic inversion, hybrid pipeline, batch execution), (4) description of all output formats. Code must have docstrings on all public functions. A REPRODUCIBILITY.md file must document: exact data sources with download URLs/dates, random seeds used, hardware specifications, and expected runtime estimates. All code must run without errors on a fresh clone (verified by running main pipeline on at least 1 target).",
+          "status": "pending",
+          "notes": null,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_items": 25,
+    "completed": 0,
+    "in_progress": 0,
+    "failed": 0,
+    "pending": 25
+  }
+}

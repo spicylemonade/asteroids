@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "created_at": "2026-02-07T12:00:00Z",
-  "updated_at": "2026-02-07T20:03:35.165422+00:00",
-  "current_agent": "writer",
+  "updated_at": "2026-02-07T20:03:36.110809+00:00",
+  "current_agent": "reviewer",
   "agent_status": {
     "orchestrator": {
       "status": "completed",
@@ -23,8 +23,8 @@
       "error": null
     },
     "reviewer": {
-      "status": "pending",
-      "started_at": null,
+      "status": "in_progress",
+      "started_at": "2026-02-07T20:03:36.110790+00:00",
       "completed_at": null,
       "error": null
     }

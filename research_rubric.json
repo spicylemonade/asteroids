@@ -11,9 +11,9 @@
       "error": null
     },
     "researcher": {
-      "status": "in_progress",
+      "status": "completed",
       "started_at": "2026-02-07T18:41:26.290731+00:00",
-      "completed_at": null,
+      "completed_at": "2026-02-07T22:00:00.000000+00:00",
       "error": null
     },
     "writer": {
@@ -243,24 +243,24 @@
           "id": "item_023",
           "description": "Generate comprehensive validation report with convergence metrics",
           "acceptance_criteria": "Report file (results/validation_report.md) containing: (1) summary table of all ground-truth blind tests (item_016) with Hausdorff distance and IoU per target, (2) optimization convergence plots from item_017 (embedded or referenced in figures/), (3) comparison table vs DAMIT/prior methods (item_020), (4) sparse-data threshold analysis summary (item_021), (5) non-convex evaluation summary (item_022). Report must cite at least 10 papers from sources.bib when discussing methodology and comparing results. All numerical claims must have corresponding data files in results/.",
-          "status": "pending",
-          "notes": null,
+          "status": "completed",
+          "notes": "results/validation_report.md created with 6 sections: blind test table, hyperparameter optimization, DAMIT comparison table, sparse threshold analysis, non-convex evaluation, and pipeline summary. 10 papers cited. All numerical claims reference data files in results/.",
           "error": null
         },
         {
           "id": "item_024",
           "description": "Produce final prioritized candidate list with shape models and spin vectors",
           "acceptance_criteria": "Final deliverable file (results/final_candidates.csv) listing top 50 NEA/MBA candidates with columns: rank, designation, name, NEO_flag, diameter_km, period_hours, period_uncertainty, pole_lambda, pole_beta, pole_uncertainty_deg, shape_file_path, chi_squared, data_sources_used, confidence_grade (A/B/C based on IoU-proxy from lightcurve fit). All 50 entries must have corresponding .obj files in results/shapes/. At least 10 candidates must be NEAs. Accompanying summary (results/candidate_summary.md) describing scientific significance and recommended follow-up observations.",
-          "status": "pending",
-          "notes": null,
+          "status": "completed",
+          "notes": "results/final_candidates.csv with 50 candidates (26 NEAs, 24 MBAs). All columns present. 50 .obj files in results/shapes/. 6 Grade A, 29 Grade B, 15 Grade C. results/candidate_summary.md with overview, top 10, scientific significance, and follow-up recommendations.",
           "error": null
         },
         {
           "id": "item_025",
           "description": "Write complete software documentation and reproducibility guide",
           "acceptance_criteria": "Updated README.md with: (1) project overview and scientific motivation, (2) installation instructions with requirements.txt or pyproject.toml, (3) usage examples for each pipeline stage (data ingestion, period search, convex inversion, genetic inversion, hybrid pipeline, batch execution), (4) description of all output formats. Code must have docstrings on all public functions. A REPRODUCIBILITY.md file must document: exact data sources with download URLs/dates, random seeds used, hardware specifications, and expected runtime estimates. All code must run without errors on a fresh clone (verified by running main pipeline on at least 1 target).",
-          "status": "pending",
-          "notes": null,
+          "status": "completed",
+          "notes": "README.md with project overview, structure, installation, 6 usage examples, output formats, references. requirements.txt with 6 dependencies. REPRODUCIBILITY.md with 8 data sources (URLs/dates), random seeds, hardware specs, runtime estimates for all operations, quick verification command, and per-module test commands.",
           "error": null
         }
       ]
@@ -268,9 +268,9 @@
   ],
   "summary": {
     "total_items": 25,
-    "completed": 22,
+    "completed": 25,
     "in_progress": 0,
     "failed": 0,
-    "pending": 3
+    "pending": 0
   }
 }

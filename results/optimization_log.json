@@ -1,0 +1,48 @@
+{
+  "max_iterations": 3,
+  "target_iou": 0.95,
+  "target_hausdorff": 0.05,
+  "best_config": "less_reg",
+  "best_iou": 0.4428540446757753,
+  "log": [
+    {
+      "iteration": 1,
+      "config": "baseline",
+      "hyperparameters": {
+        "lambda_smooth": 1.0,
+        "lambda_area": 0.1,
+        "subdivisions": 2,
+        "max_iterations": 80
+      },
+      "iou": 0.4415516792501953,
+      "hausdorff": 0.6365446475726738,
+      "status": "completed"
+    },
+    {
+      "iteration": 2,
+      "config": "less_reg",
+      "hyperparameters": {
+        "lambda_smooth": 0.5,
+        "lambda_area": 0.05,
+        "subdivisions": 2,
+        "max_iterations": 100
+      },
+      "iou": 0.4428540446757753,
+      "hausdorff": 0.6904370454070097,
+      "status": "completed"
+    },
+    {
+      "iteration": 3,
+      "config": "more_reg",
+      "hyperparameters": {
+        "lambda_smooth": 2.0,
+        "lambda_area": 0.2,
+        "subdivisions": 2,
+        "max_iterations": 100
+      },
+      "iou": 0.4403502687705913,
+      "hausdorff": 0.6918797302930481,
+      "status": "completed"
+    }
+  ]
+}

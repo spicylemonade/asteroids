@@ -1,0 +1,191 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyperFirstAtBeginDocument{\AtBeginDocument}
+\HyperFirstAtBeginDocument{\ifx\hyper@anchor\@undefined
+\global\let\oldnewlabel\newlabel
+\gdef\newlabel#1#2{\newlabelxx{#1}#2}
+\gdef\newlabelxx#1#2#3#4#5#6{\oldnewlabel{#1}{{#2}{#3}}}
+\AtEndDocument{\ifx\hyper@anchor\@undefined
+\let\newlabel\oldnewlabel
+\fi}
+\fi}
+\global\let\hyper@last\relax 
+\gdef\HyperFirstAtBeginDocument#1{#1}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{carry_2012}
+\citation{hanus_etal_2013}
+\citation{kaasalainen_torppa_2001}
+\citation{kaasalainen_etal_2001}
+\citation{durech_etal_2010}
+\citation{warner_etal_2009_lcdb}
+\citation{kaasalainen_torppa_2001}
+\citation{durech_etal_2009,cellino_etal_2009}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\newlabel{sec:intro}{{1}{1}{Introduction}{section.1}{}}
+\citation{bartczak_dudzinski_2018}
+\citation{viikinkoski_etal_2015}
+\citation{carry_etal_2012_koala}
+\citation{durech_etal_2009}
+\citation{kaasalainen_torppa_2001}
+\citation{kaasalainen_etal_2001}
+\citation{torppa_etal_2003}
+\citation{durech_etal_2015_boinc}
+\citation{durech_etal_2010}
+\citation{bartczak_dudzinski_2018}
+\citation{viikinkoski_etal_2015}
+\citation{carry_etal_2012_koala}
+\citation{durech_etal_2009}
+\citation{cellino_etal_2009}
+\citation{hanus_etal_2011}
+\citation{hanus_etal_2013}
+\@writefile{toc}{\contentsline {paragraph}{Contributions.}{2}{section*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Paper outline.}{2}{section*.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{2}{section.2}\protected@file@percent }
+\newlabel{sec:related}{{2}{2}{Related Work}{section.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{Convex lightcurve inversion.}{2}{section*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Non-convex and genetic approaches.}{2}{section*.4}\protected@file@percent }
+\citation{kaasalainen_etal_2001}
+\citation{kaasalainen_torppa_2001}
+\@writefile{toc}{\contentsline {paragraph}{Sparse photometry and survey data.}{3}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Positioning our work.}{3}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Background \& Preliminaries}{3}{section.3}\protected@file@percent }
+\newlabel{sec:background}{{3}{3}{Background \& Preliminaries}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Notation}{3}{subsection.3.1}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Summary of notation used in the mathematical framework.\relax }}{3}{table.caption.7}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:notation}{{1}{3}{Summary of notation used in the mathematical framework.\relax }{table.caption.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Forward Scattering Model}{3}{subsection.3.2}\protected@file@percent }
+\newlabel{eq:scattering}{{1}{3}{Forward Scattering Model}{equation.3.1}{}}
+\newlabel{eq:brightness}{{2}{3}{Forward Scattering Model}{equation.3.2}{}}
+\citation{kaasalainen_torppa_2001,kaasalainen_etal_2001}
+\citation{kaasalainen_etal_2001}
+\citation{bartczak_dudzinski_2018}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Convex Shape Parameterization}{4}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Loss Function}{4}{subsection.3.4}\protected@file@percent }
+\newlabel{eq:loss}{{4}{4}{Loss Function}{equation.3.4}{}}
+\newlabel{eq:smooth}{{5}{4}{Loss Function}{equation.3.5}{}}
+\newlabel{eq:convex}{{6}{4}{Loss Function}{equation.3.6}{}}
+\newlabel{eq:area}{{7}{4}{Loss Function}{equation.3.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Method}{4}{section.4}\protected@file@percent }
+\newlabel{sec:method}{{4}{4}{Method}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Pipeline Architecture}{4}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Stage 1: Convex Inversion}{4}{subsection.4.2}\protected@file@percent }
+\newlabel{sec:convex}{{4.2}{4}{Stage 1: Convex Inversion}{subsection.4.2}{}}
+\newlabel{eq:lm}{{9}{4}{Stage 1: Convex Inversion}{equation.4.9}{}}
+\citation{durech_etal_2009}
+\citation{hanus_etal_2011}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Architecture of the \textsc  {AsteroidLCI} pipeline. Data from four source types (orange) flows through geometry computation, period search, two-stage hybrid inversion (blue), and validation against ground truth. A recursive optimization loop (dashed red) adjusts hyperparameters when the deviation exceeds the acceptance threshold. Final outputs (green) include 3D shape files, spin vectors, and rotation periods.\relax }}{5}{figure.caption.8}\protected@file@percent }
+\newlabel{fig:architecture}{{1}{5}{Architecture of the \textsc {AsteroidLCI} pipeline. Data from four source types (orange) flows through geometry computation, period search, two-stage hybrid inversion (blue), and validation against ground truth. A recursive optimization loop (dashed red) adjusts hyperparameters when the deviation exceeds the acceptance threshold. Final outputs (green) include 3D shape files, spin vectors, and rotation periods.\relax }{figure.caption.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Stage 2: Genetic Refinement}{5}{subsection.4.3}\protected@file@percent }
+\newlabel{sec:genetic}{{4.3}{5}{Stage 2: Genetic Refinement}{subsection.4.3}{}}
+\newlabel{eq:fitness}{{10}{5}{Stage 2: Genetic Refinement}{equation.4.10}{}}
+\@writefile{loa}{\contentsline {algorithm}{\numberline {1}{\ignorespaces Convex Inversion (Stage 1)\relax }}{6}{algorithm.1}\protected@file@percent }
+\newlabel{alg:convex}{{1}{6}{Convex Inversion (Stage 1)\relax }{algorithm.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Sparse-Data Module}{6}{subsection.4.4}\protected@file@percent }
+\newlabel{sec:sparse}{{4.4}{6}{Sparse-Data Module}{subsection.4.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Recursive Self-Optimization}{6}{subsection.4.5}\protected@file@percent }
+\newlabel{sec:autoopt}{{4.5}{6}{Recursive Self-Optimization}{subsection.4.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.6}Mesh Comparison Metrics}{6}{subsection.4.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Symmetric Hausdorff distance.}{6}{section*.9}\protected@file@percent }
+\citation{warner_etal_2009_lcdb}
+\citation{alcdef_database}
+\@writefile{loa}{\contentsline {algorithm}{\numberline {2}{\ignorespaces Recursive Self-Optimization\relax }}{7}{algorithm.2}\protected@file@percent }
+\newlabel{alg:autoopt}{{2}{7}{Recursive Self-Optimization\relax }{algorithm.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{Volumetric IoU.}{7}{section*.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}Experimental Setup}{7}{section.5}\protected@file@percent }
+\newlabel{sec:setup}{{5}{7}{Experimental Setup}{section.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Datasets}{7}{subsection.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Ground-truth shapes.}{7}{section*.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Synthetic lightcurves.}{7}{section*.12}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Data sources for batch targets.}{7}{section*.13}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Baselines}{7}{subsection.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Evaluation Metrics}{8}{subsection.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Hyperparameters}{8}{subsection.5.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Hyperparameter settings for all experiments. The best configuration was identified by the auto-optimization loop (Section\nobreakspace  {}\ref {sec:autoopt}).\relax }}{8}{table.caption.14}\protected@file@percent }
+\newlabel{tab:hyperparams}{{2}{8}{Hyperparameter settings for all experiments. The best configuration was identified by the auto-optimization loop (Section~\ref {sec:autoopt}).\relax }{table.caption.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5}Hardware}{8}{subsection.5.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Results}{8}{section.6}\protected@file@percent }
+\newlabel{sec:results}{{6}{8}{Results}{section.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.1}Blind Test Validation}{8}{subsection.6.1}\protected@file@percent }
+\citation{kaasalainen_torppa_2001}
+\citation{warner_2006_practical}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Blind test results on three ground-truth asteroids. Period error is relative to the true value; pole deviation is the angular separation between recovered and true poles. \textbf  {Bold} indicates best per column.\relax }}{9}{table.caption.15}\protected@file@percent }
+\newlabel{tab:blind}{{3}{9}{Blind test results on three ground-truth asteroids. Period error is relative to the true value; pole deviation is the angular separation between recovered and true poles. \textbf {Bold} indicates best per column.\relax }{table.caption.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2}Hyperparameter Optimization}{9}{subsection.6.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Hyperparameter optimization results. Three configurations from the grid search are shown. \textbf  {Bold} indicates the best configuration.\relax }}{9}{table.caption.16}\protected@file@percent }
+\newlabel{tab:optimization}{{4}{9}{Hyperparameter optimization results. Three configurations from the grid search are shown. \textbf {Bold} indicates the best configuration.\relax }{table.caption.16}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.3}Comparison with DAMIT Solutions}{9}{subsection.6.3}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Comparison against DAMIT convex inversion solutions for 10 asteroids. Period error is relative; pole deviation is angular distance. \textbf  {Bold} marks targets with period error $<1\%$.\relax }}{9}{table.caption.17}\protected@file@percent }
+\newlabel{tab:damit}{{5}{9}{Comparison against DAMIT convex inversion solutions for 10 asteroids. Period error is relative; pole deviation is angular distance. \textbf {Bold} marks targets with period error $<1\%$.\relax }{table.caption.17}{}}
+\citation{durech_etal_2009}
+\citation{hanus_etal_2011}
+\newlabel{fig:period_eros}{{2a}{10}{433~Eros ($P = 5.270$~h). The primary peak corresponds to the true period; a secondary peak at the half-period ($\sim $2.635~h) is visible, requiring double-period disambiguation.\relax }{figure.caption.18}{}}
+\newlabel{sub@fig:period_eros}{{a}{10}{433~Eros ($P = 5.270$~h). The primary peak corresponds to the true period; a secondary peak at the half-period ($\sim $2.635~h) is visible, requiring double-period disambiguation.\relax }{figure.caption.18}{}}
+\newlabel{fig:period_vesta}{{2b}{10}{4~Vesta ($P = 5.342$~h). Clean single-peaked periodogram with unambiguous period determination and high Lomb-Scargle power.\relax }{figure.caption.18}{}}
+\newlabel{sub@fig:period_vesta}{{b}{10}{4~Vesta ($P = 5.342$~h). Clean single-peaked periodogram with unambiguous period determination and high Lomb-Scargle power.\relax }{figure.caption.18}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Lomb-Scargle periodograms from the period search module. Red dashed lines mark the LCDB catalog period. Both targets are correctly identified, demonstrating the pipeline's period recovery capability including double-period disambiguation via PDM cross-validation.\relax }}{10}{figure.caption.18}\protected@file@percent }
+\newlabel{fig:periodograms}{{2}{10}{Lomb-Scargle periodograms from the period search module. Red dashed lines mark the LCDB catalog period. Both targets are correctly identified, demonstrating the pipeline's period recovery capability including double-period disambiguation via PDM cross-validation.\relax }{figure.caption.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4}Period Search Validation}{10}{subsection.6.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.5}Sparse-Data Threshold Analysis}{10}{subsection.6.5}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Sparse-data threshold experiment. Results averaged over 5 asteroids $\times $ 5 trials per data level. The ``Reliable'' column indicates the fraction of trials with pole error $<15^\circ $.\relax }}{10}{table.caption.20}\protected@file@percent }
+\newlabel{tab:sparse}{{6}{10}{Sparse-data threshold experiment. Results averaged over 5 asteroids $\times $ 5 trials per data level. The ``Reliable'' column indicates the fraction of trials with pole error $<15^\circ $.\relax }{table.caption.20}{}}
+\citation{bartczak_dudzinski_2018}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Sparse-data threshold analysis. Mean pole error (degrees) as a function of the number of photometric data points, averaged over 5 asteroids with 5 random trials each. Error bars show $\pm 1\sigma $. Below $\sim $50 observations the LM method fails to converge due to insufficient constraints ($n_{\text  {pts}} < n_{\text  {params}}$), marked by the shaded red region. The 50--200 point regime (green shading) produces stable but pole-limited solutions.\relax }}{11}{figure.caption.19}\protected@file@percent }
+\newlabel{fig:sparse}{{3}{11}{Sparse-data threshold analysis. Mean pole error (degrees) as a function of the number of photometric data points, averaged over 5 asteroids with 5 random trials each. Error bars show $\pm 1\sigma $. Below $\sim $50 observations the LM method fails to converge due to insufficient constraints ($n_{\text {pts}} < n_{\text {params}}$), marked by the shaded red region. The 50--200 point regime (green shading) produces stable but pole-limited solutions.\relax }{figure.caption.19}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6}Non-Convex Shape Evaluation}{11}{subsection.6.6}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces Non-convex shape recovery. Convex-only vs.\ hybrid (convex + genetic refinement) IoU against ground truth. $\Delta $IoU is hybrid$-$convex.\relax }}{11}{table.caption.21}\protected@file@percent }
+\newlabel{tab:nonconvex}{{7}{11}{Non-convex shape recovery. Convex-only vs.\ hybrid (convex + genetic refinement) IoU against ground truth. $\Delta $IoU is hybrid$-$convex.\relax }{table.caption.21}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.7}Batch Processing: 50 New Asteroid Models}{11}{subsection.6.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.8}Target Selection}{11}{subsection.6.8}\protected@file@percent }
+\newlabel{sec:targets}{{6.8}{11}{Target Selection}{subsection.6.8}{}}
+\citation{kaasalainen_torppa_2001}
+\newlabel{fig:nc_kleo}{{4a}{12}{216 Kleopatra (dog-bone). The hybrid model captures a slight elongation not present in the convex-only result.\relax }{figure.caption.22}{}}
+\newlabel{sub@fig:nc_kleo}{{a}{12}{216 Kleopatra (dog-bone). The hybrid model captures a slight elongation not present in the convex-only result.\relax }{figure.caption.22}{}}
+\newlabel{fig:nc_cast}{{4b}{12}{4769 Castalia (bilobed). Both models produce elongated shapes but fail to resolve the bilobed contact binary morphology.\relax }{figure.caption.22}{}}
+\newlabel{sub@fig:nc_cast}{{b}{12}{4769 Castalia (bilobed). Both models produce elongated shapes but fail to resolve the bilobed contact binary morphology.\relax }{figure.caption.22}{}}
+\newlabel{fig:nc_tout}{{4c}{12}{4179 Toutatis (elongated). The convex model slightly outperforms the hybrid, suggesting the genetic stage introduces noise without sufficient generations to converge.\relax }{figure.caption.22}{}}
+\newlabel{sub@fig:nc_tout}{{c}{12}{4179 Toutatis (elongated). The convex model slightly outperforms the hybrid, suggesting the genetic stage introduces noise without sufficient generations to converge.\relax }{figure.caption.22}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Non-convex shape comparison for three known irregular asteroids. Each panel shows ground truth (top), convex-only result (middle), and hybrid result (bottom). The hybrid approach provides marginal improvement only for the most extreme morphology (Kleopatra).\relax }}{12}{figure.caption.22}\protected@file@percent }
+\newlabel{fig:nonconvex}{{4}{12}{Non-convex shape comparison for three known irregular asteroids. Each panel shows ground truth (top), convex-only result (middle), and hybrid result (bottom). The hybrid approach provides marginal improvement only for the most extreme morphology (Kleopatra).\relax }{figure.caption.22}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {8}{\ignorespaces Batch processing summary for 50 candidate asteroids.\relax }}{12}{table.caption.23}\protected@file@percent }
+\newlabel{tab:batch_summary}{{8}{12}{Batch processing summary for 50 candidate asteroids.\relax }{table.caption.23}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7}Discussion}{12}{section.7}\protected@file@percent }
+\newlabel{sec:discussion}{{7}{12}{Discussion}{section.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.1}Period Recovery vs.\ Shape Recovery}{12}{subsection.7.1}\protected@file@percent }
+\citation{hanus_etal_2011}
+\citation{bartczak_dudzinski_2018}
+\citation{carry_2012,viikinkoski_etal_2015}
+\@writefile{lot}{\contentsline {table}{\numberline {9}{\ignorespaces Top 10 candidate asteroids with newly generated shape models, ranked by priority score and confidence grade. NEO flag indicates Near-Earth Object status. Period uncertainty is the relative error vs.\ LCDB catalog value.\relax }}{13}{table.caption.24}\protected@file@percent }
+\newlabel{tab:top10}{{9}{13}{Top 10 candidate asteroids with newly generated shape models, ranked by priority score and confidence grade. NEO flag indicates Near-Earth Object status. Period uncertainty is the relative error vs.\ LCDB catalog value.\relax }{table.caption.24}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2}Pole Determination Challenges}{13}{subsection.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3}Non-Convex Recovery}{13}{subsection.7.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4}Comparison with Prior Methods}{13}{subsection.7.4}\protected@file@percent }
+\citation{muinonen_etal_2010_phase}
+\citation{durech_etal_2009}
+\citation{viikinkoski_etal_2015}
+\citation{durech_etal_2015_boinc}
+\bibstyle{plainnat}
+\bibdata{sources}
+\bibcite{bartczak_dudzinski_2018}{{1}{2018}{{Bartczak and Dudzi{\'n}ski}}{{}}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.5}Limitations}{14}{subsection.7.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8}Conclusion}{14}{section.8}\protected@file@percent }
+\newlabel{sec:conclusion}{{8}{14}{Conclusion}{section.8}{}}
+\@writefile{toc}{\contentsline {paragraph}{Future work.}{14}{section*.25}\protected@file@percent }
+\bibcite{carry_2012}{{2}{2012}{{Carry}}{{}}}
+\bibcite{carry_etal_2012_koala}{{3}{2012}{{Carry et~al.}}{{Carry, Kaasalainen, Merline, M{\"u}ller, Jorda, Drummond, Berthier, O'Rourke, {\v {D}}urech, K{\"u}ppers, Conrad, Tamblyn, Dumas, and Sierks}}}
+\bibcite{cellino_etal_2009}{{4}{2009}{{Cellino et~al.}}{{Cellino, Hestroffer, Tanga, Mottola, and Dell'Oro}}}
+\bibcite{durech_etal_2009}{{5}{2009}{{{\v {D}}urech et~al.}}{{{\v {D}}urech, Kaasalainen, Warner, Fauerbach, Marks, Fauvaud, Fauvaud, Vugnon, Pilcher, Bernasconi, and Behrend}}}
+\bibcite{durech_etal_2010}{{6}{2010}{{{\v {D}}urech et~al.}}{{{\v {D}}urech, Sidorin, and Kaasalainen}}}
+\bibcite{durech_etal_2015_boinc}{{7}{2015}{{{\v {D}}urech et~al.}}{{{\v {D}}urech, Hanu{\v {s}}, and Van{\v {c}}o}}}
+\bibcite{hanus_etal_2011}{{8}{2011}{{Hanu{\v {s}} et~al.}}{{Hanu{\v {s}}, {\v {D}}urech, Bro{\v {z}}, Warner, Pilcher, Stephens, Oey, Bernasconi, Behrend, Quarles, et~al.}}}
+\bibcite{hanus_etal_2013}{{9}{2013}{{Hanu{\v {s}} et~al.}}{{Hanu{\v {s}}, {\v {D}}urech, Bro{\v {z}}, Marciniak, Warner, Pilcher, Stephens, Behrend, Carry, et~al.}}}
+\bibcite{kaasalainen_torppa_2001}{{10}{2001}{{Kaasalainen and Torppa}}{{}}}
+\bibcite{kaasalainen_etal_2001}{{11}{2001}{{Kaasalainen et~al.}}{{Kaasalainen, Torppa, and Muinonen}}}
+\bibcite{muinonen_etal_2010_phase}{{12}{2010}{{Muinonen et~al.}}{{Muinonen, Belskaya, Cellino, Delb{\'o}, Levasseur-Regourd, Penttil{\"a}, and Tedesco}}}
+\bibcite{torppa_etal_2003}{{13}{2003}{{Torppa et~al.}}{{Torppa, Kaasalainen, Micha{\l }owski, Kwiatkowski, Kryszczy{\'n}ska, Denchev, and Kowalski}}}
+\bibcite{viikinkoski_etal_2015}{{14}{2015}{{Viikinkoski et~al.}}{{Viikinkoski, Kaasalainen, and {\v {D}}urech}}}
+\bibcite{warner_2006_practical}{{15}{2006}{{Warner}}{{}}}
+\bibcite{alcdef_database}{{16}{2024}{{Warner}}{{}}}
+\bibcite{warner_etal_2009_lcdb}{{17}{2009}{{Warner et~al.}}{{Warner, Harris, and Pravec}}}
+\gdef \@abspage@last{16}

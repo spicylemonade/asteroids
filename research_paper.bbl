@@ -1,0 +1,163 @@
+\begin{thebibliography}{17}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bartczak and Dudzi{\'n}ski(2018)]{bartczak_dudzinski_2018}
+Przemys{\l}aw Bartczak and Grzegorz Dudzi{\'n}ski.
+\newblock Shaping asteroid models using genetic evolution ({SAGE}).
+\newblock \emph{Monthly Notices of the Royal Astronomical Society},
+  473\penalty0 (4):\penalty0 5050--5065, 2018.
+\newblock \doi{10.1093/mnras/stx2535}.
+\newblock URL \url{https://academic.oup.com/mnras/article/473/4/5050/4657825}.
+
+\bibitem[Carry(2012)]{carry_2012}
+Benoit Carry.
+\newblock Density of asteroids.
+\newblock \emph{Planetary and Space Science}, 73:\penalty0 98--118, 2012.
+\newblock \doi{10.1016/j.pss.2012.03.009}.
+\newblock URL \url{https://arxiv.org/abs/1203.4336}.
+
+\bibitem[Carry et~al.(2012)Carry, Kaasalainen, Merline, M{\"u}ller, Jorda,
+  Drummond, Berthier, O'Rourke, {\v{D}}urech, K{\"u}ppers, Conrad, Tamblyn,
+  Dumas, and Sierks]{carry_etal_2012_koala}
+Benoit Carry, Mikko Kaasalainen, W.~J. Merline, T.~G. M{\"u}ller, L.~Jorda,
+  J.~D. Drummond, J.~Berthier, L.~O'Rourke, Josef {\v{D}}urech, M.~K{\"u}ppers,
+  A.~Conrad, P.~Tamblyn, C.~Dumas, and H.~Sierks.
+\newblock Shape modeling technique {KOALA} validated by {ESA} {Rosetta} at
+  ({21}) {Lutetia}.
+\newblock \emph{Planetary and Space Science}, 66:\penalty0 200--212, 2012.
+\newblock \doi{10.1016/j.pss.2011.12.018}.
+\newblock URL \url{https://arxiv.org/abs/1112.5944}.
+
+\bibitem[Cellino et~al.(2009)Cellino, Hestroffer, Tanga, Mottola, and
+  Dell'Oro]{cellino_etal_2009}
+Alberto Cellino, Daniel Hestroffer, Philippe Tanga, Stefano Mottola, and Aldo
+  Dell'Oro.
+\newblock Genetic inversion of sparse disk-integrated photometric data of
+  asteroids: application to {Hipparcos} data.
+\newblock \emph{Astronomy \& Astrophysics}, 506:\penalty0 935--954, 2009.
+\newblock \doi{10.1051/0004-6361/200912134}.
+\newblock URL
+  \url{https://www.aanda.org/articles/aa/full_html/2009/41/aa12134-09/aa12134-09.html}.
+
+\bibitem[{\v{D}}urech et~al.(2009){\v{D}}urech, Kaasalainen, Warner, Fauerbach,
+  Marks, Fauvaud, Fauvaud, Vugnon, Pilcher, Bernasconi, and
+  Behrend]{durech_etal_2009}
+Josef {\v{D}}urech, Mikko Kaasalainen, Brian~D. Warner, Michael Fauerbach,
+  Scott~A. Marks, St{\'e}phane Fauvaud, Maxime Fauvaud, Jean-Michel Vugnon,
+  Frederick Pilcher, Laurent Bernasconi, and Raoul Behrend.
+\newblock Asteroid models from combined sparse and dense photometric data.
+\newblock \emph{Astronomy \& Astrophysics}, 493:\penalty0 291--296, 2009.
+\newblock \doi{10.1051/0004-6361:200810393}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2009A&A...493..291D}.
+
+\bibitem[{\v{D}}urech et~al.(2010){\v{D}}urech, Sidorin, and
+  Kaasalainen]{durech_etal_2010}
+Josef {\v{D}}urech, Vojt{\v{e}}ch Sidorin, and Mikko Kaasalainen.
+\newblock {DAMIT}: a database of asteroid models from inversion techniques.
+\newblock \emph{Astronomy \& Astrophysics}, 513:\penalty0 A46, 2010.
+\newblock \doi{10.1051/0004-6361/200912693}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2010A&A...513A..46D}.
+
+\bibitem[{\v{D}}urech et~al.(2015){\v{D}}urech, Hanu{\v{s}}, and
+  Van{\v{c}}o]{durech_etal_2015_boinc}
+Josef {\v{D}}urech, Josef Hanu{\v{s}}, and Radim Van{\v{c}}o.
+\newblock {Asteroids@home}---{A} {BOINC} distributed computing project for
+  asteroid shape reconstruction.
+\newblock \emph{Astronomy and Computing}, 13:\penalty0 80--84, 2015.
+\newblock \doi{10.1016/j.ascom.2015.09.004}.
+\newblock URL \url{https://arxiv.org/abs/1511.08640}.
+
+\bibitem[Hanu{\v{s}} et~al.(2011)Hanu{\v{s}}, {\v{D}}urech, Bro{\v{z}}, Warner,
+  Pilcher, Stephens, Oey, Bernasconi, Behrend, Quarles,
+  et~al.]{hanus_etal_2011}
+Josef Hanu{\v{s}}, Josef {\v{D}}urech, Marek Bro{\v{z}}, Brian~D. Warner,
+  Frederick Pilcher, Robert Stephens, Julian Oey, Laurent Bernasconi, Raoul
+  Behrend, B.~Quarles, et~al.
+\newblock A study of asteroid pole-latitude distribution based on an extended
+  set of shape models derived by the lightcurve inversion method.
+\newblock \emph{Astronomy \& Astrophysics}, 530:\penalty0 A134, 2011.
+\newblock \doi{10.1051/0004-6361/201116738}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2011A&A...530A.134H}.
+
+\bibitem[Hanu{\v{s}} et~al.(2013)Hanu{\v{s}}, {\v{D}}urech, Bro{\v{z}},
+  Marciniak, Warner, Pilcher, Stephens, Behrend, Carry,
+  et~al.]{hanus_etal_2013}
+Josef Hanu{\v{s}}, Josef {\v{D}}urech, Marek Bro{\v{z}}, Anna Marciniak,
+  Brian~D. Warner, Frederick Pilcher, Robert Stephens, Raoul Behrend, Benoit
+  Carry, et~al.
+\newblock Asteroids' physical models from combined dense and sparse photometry
+  and scaling of the {YORP} effect by the observed obliquity distribution.
+\newblock \emph{Astronomy \& Astrophysics}, 551:\penalty0 A67, 2013.
+\newblock \doi{10.1051/0004-6361/201220701}.
+\newblock URL \url{https://arxiv.org/abs/1301.6943}.
+
+\bibitem[Kaasalainen and Torppa(2001)]{kaasalainen_torppa_2001}
+Mikko Kaasalainen and Johanna Torppa.
+\newblock Optimization methods for asteroid lightcurve inversion. {I}. shape
+  determination.
+\newblock \emph{Icarus}, 153:\penalty0 24--36, 2001.
+\newblock \doi{10.1006/icar.2001.6673}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2001Icar..153...24K}.
+
+\bibitem[Kaasalainen et~al.(2001)Kaasalainen, Torppa, and
+  Muinonen]{kaasalainen_etal_2001}
+Mikko Kaasalainen, Johanna Torppa, and Karri Muinonen.
+\newblock Optimization methods for asteroid lightcurve inversion. {II}. the
+  complete inverse problem.
+\newblock \emph{Icarus}, 153:\penalty0 37--51, 2001.
+\newblock \doi{10.1006/icar.2001.6674}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2001Icar..153...37K}.
+
+\bibitem[Muinonen et~al.(2010)Muinonen, Belskaya, Cellino, Delb{\'o},
+  Levasseur-Regourd, Penttil{\"a}, and Tedesco]{muinonen_etal_2010_phase}
+Karri Muinonen, Irina~N. Belskaya, Alberto Cellino, Marco Delb{\'o},
+  Anny-Chantal Levasseur-Regourd, Antti Penttil{\"a}, and Edward~F. Tedesco.
+\newblock A three-parameter magnitude phase function for asteroids.
+\newblock \emph{Icarus}, 209:\penalty0 542--555, 2010.
+\newblock \doi{10.1016/j.icarus.2010.04.003}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2010Icar..209..542M}.
+
+\bibitem[Torppa et~al.(2003)Torppa, Kaasalainen, Micha{\l}owski, Kwiatkowski,
+  Kryszczy{\'n}ska, Denchev, and Kowalski]{torppa_etal_2003}
+J.~Torppa, M.~Kaasalainen, T.~Micha{\l}owski, T.~Kwiatkowski,
+  A.~Kryszczy{\'n}ska, P.~Denchev, and R.~Kowalski.
+\newblock Shapes and rotational properties of thirty asteroids from photometric
+  data.
+\newblock \emph{Icarus}, 164:\penalty0 346--383, 2003.
+\newblock \doi{10.1016/S0019-1035(03)00146-5}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2003Icar..164..346T}.
+
+\bibitem[Viikinkoski et~al.(2015)Viikinkoski, Kaasalainen, and
+  {\v{D}}urech]{viikinkoski_etal_2015}
+Matti Viikinkoski, Mikko Kaasalainen, and Josef {\v{D}}urech.
+\newblock {ADAM}: a general method for using various data types in asteroid
+  reconstruction.
+\newblock \emph{Astronomy \& Astrophysics}, 576:\penalty0 A8, 2015.
+\newblock \doi{10.1051/0004-6361/201425259}.
+\newblock URL \url{https://arxiv.org/abs/1501.05958}.
+
+\bibitem[Warner(2006)]{warner_2006_practical}
+Brian~D. Warner.
+\newblock \emph{A Practical Guide to Lightcurve Photometry and Analysis}.
+\newblock Springer, 2006.
+\newblock \doi{10.1007/978-0-387-33391-1}.
+\newblock URL \url{https://www.springer.com/gp/book/9780387293653}.
+
+\bibitem[Warner(2024)]{alcdef_database}
+Brian~D. Warner.
+\newblock {ALCDEF}: Asteroid lightcurve data exchange format database, 2024.
+\newblock URL \url{https://alcdef.org/}.
+\newblock Accessed: 2026-02-07.
+
+\bibitem[Warner et~al.(2009)Warner, Harris, and Pravec]{warner_etal_2009_lcdb}
+Brian~D. Warner, Alan~W. Harris, and Petr Pravec.
+\newblock The asteroid lightcurve database.
+\newblock \emph{Icarus}, 202:\penalty0 134--146, 2009.
+\newblock \doi{10.1016/j.icarus.2009.02.003}.
+\newblock URL \url{https://ui.adsabs.harvard.edu/abs/2009Icar..202..134W}.
+
+\end{thebibliography}

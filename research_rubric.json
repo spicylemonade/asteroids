@@ -1,8 +1,8 @@
 {
   "version": "1.0",
   "created_at": "2026-02-07T12:00:00Z",
-  "updated_at": "2026-02-07T19:15:00.000000+00:00",
-  "current_agent": "researcher",
+  "updated_at": "2026-02-07T20:03:35.165422+00:00",
+  "current_agent": "writer",
   "agent_status": {
     "orchestrator": {
       "status": "completed",
@@ -13,13 +13,13 @@
     "researcher": {
       "status": "completed",
       "started_at": "2026-02-07T18:41:26.290731+00:00",
-      "completed_at": "2026-02-07T22:00:00.000000+00:00",
+      "completed_at": "2026-02-07T19:57:24.109867+00:00",
       "error": null
     },
     "writer": {
-      "status": "pending",
-      "started_at": null,
-      "completed_at": null,
+      "status": "completed",
+      "started_at": "2026-02-07T19:57:24.110898+00:00",
+      "completed_at": "2026-02-07T20:03:35.165402+00:00",
       "error": null
     },
     "reviewer": {

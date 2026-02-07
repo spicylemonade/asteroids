@@ -71,8 +71,8 @@
           "id": "item_005",
           "description": "Formalize the mathematical framework for the hybrid inversion engine",
           "acceptance_criteria": "Document (math_framework.md) specifying: (1) the forward scattering model (Lommel-Seeliger + Lambert or Hapke BRDF) with explicit equations, (2) convex shape parameterization via spherical harmonics or vertex facet representation, (3) the chi-squared + regularization loss function with at least 3 regularization terms (smoothness, convexity penalty, area weighting), (4) gradient derivations for Levenberg-Marquardt or conjugate-gradient minimizer, (5) genetic algorithm chromosome encoding for non-convex shapes. All equations must reference the specific papers from sources.bib they derive from.",
-          "status": "pending",
-          "notes": null,
+          "status": "completed",
+          "notes": "math_framework.md created with 6 sections: (1) Forward scattering model (LS+Lambert with explicit equations), (2) Convex shape parameterization (spherical harmonics up to l=8 and vertex-facet), (3) Chi-squared + 3 regularization terms (smoothness, convexity, area), (4) Levenberg-Marquardt with analytic Jacobian derivations, (5) Genetic algorithm chromosome encoding per Bartczak & Dudzinski 2018, (6) Hybrid pipeline design. All equations reference sources.bib.",
           "error": null
         }
       ]
@@ -268,9 +268,9 @@
   ],
   "summary": {
     "total_items": 25,
-    "completed": 4,
+    "completed": 5,
     "in_progress": 0,
     "failed": 0,
-    "pending": 21
+    "pending": 20
   }
 }

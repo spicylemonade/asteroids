@@ -1,0 +1,49 @@
+{
+  "n_targets": 3,
+  "n_completed": 3,
+  "n_improved_by_008": 0,
+  "results": [
+    {
+      "designation": "216",
+      "name": "Kleopatra",
+      "shape_type": "dogbone",
+      "convex_iou": 0.4219634759161662,
+      "hybrid_iou": 0.43083850553730074,
+      "iou_improvement": 0.008875029621134567,
+      "convex_time": 5.1523473262786865,
+      "hybrid_time": 45.87688946723938,
+      "convex_chi_sq": 6470.333480035622,
+      "hybrid_fitness": 8.71746305510643,
+      "status": "completed"
+    },
+    {
+      "designation": "4769",
+      "name": "Castalia",
+      "shape_type": "bilobed",
+      "convex_iou": 0.5770157147428879,
+      "hybrid_iou": 0.5520302609232669,
+      "iou_improvement": -0.02498545381962103,
+      "convex_time": 12.004302740097046,
+      "hybrid_time": 51.53123474121094,
+      "convex_chi_sq": 13551.597496476294,
+      "hybrid_fitness": 15.092854412142257,
+      "status": "completed"
+    },
+    {
+      "designation": "4179",
+      "name": "Toutatis",
+      "shape_type": "elongated",
+      "convex_iou": 0.42935422516076444,
+      "hybrid_iou": 0.38656233781787697,
+      "iou_improvement": -0.04279188734288747,
+      "convex_time": 10.180595397949219,
+      "hybrid_time": 54.36124801635742,
+      "convex_chi_sq": 25294.09650384342,
+      "hybrid_fitness": 37.16325001580815,
+      "status": "completed"
+    }
+  ],
+  "mean_convex_iou": 0.4761111386066062,
+  "mean_hybrid_iou": 0.45647703475948154,
+  "mean_improvement": -0.019634103847124645
+}

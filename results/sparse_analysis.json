@@ -1,0 +1,60 @@
+{
+  "data_levels": [
+    200,
+    100,
+    50,
+    25,
+    10
+  ],
+  "n_trials_per_level": 5,
+  "n_asteroids": 5,
+  "level_summaries": {
+    "200": {
+      "n_trials": 25,
+      "mean_pole_error": 40.215487667984185,
+      "std_pole_error": 17.369077452228773,
+      "median_pole_error": 39.64622433297834,
+      "mean_chi_sq": 212.6150813120359,
+      "reliable_fraction": 0.2,
+      "converged_count": 25
+    },
+    "100": {
+      "n_trials": 25,
+      "mean_pole_error": 40.0091057531733,
+      "std_pole_error": 17.174357446065425,
+      "median_pole_error": 39.63239170179464,
+      "mean_chi_sq": 60.420877078275105,
+      "reliable_fraction": 0.2,
+      "converged_count": 25
+    },
+    "50": {
+      "n_trials": 25,
+      "mean_pole_error": 40.063490517021705,
+      "std_pole_error": 17.803688853771863,
+      "median_pole_error": 39.64540267950172,
+      "mean_chi_sq": 530.8361102009261,
+      "reliable_fraction": 0.2,
+      "converged_count": 25
+    },
+    "25": {
+      "n_trials": 25,
+      "mean_pole_error": 90.0,
+      "std_pole_error": 0.0,
+      "median_pole_error": 90.0,
+      "mean_chi_sq": 999.0,
+      "reliable_fraction": 0.0,
+      "converged_count": 0
+    },
+    "10": {
+      "n_trials": 25,
+      "mean_pole_error": 90.0,
+      "std_pole_error": 0.0,
+      "median_pole_error": 90.0,
+      "mean_chi_sq": 999.0,
+      "reliable_fraction": 0.0,
+      "converged_count": 0
+    }
+  },
+  "minimum_threshold": null,
+  "threshold_criteria": "IoU > 0.70 proxy (pole_error < 15 deg) in >= 80% of trials"
+}
